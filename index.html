@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matin Shop</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,sans-serif;
+background:#101010;
+color:white;
+}
+header{
+padding:22px;
+background:#191919;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #b99a45;
+}
+.logo{color:#d8b65b;font-size:23px;font-weight:bold}
+nav a{
+color:white;
+text-decoration:none;
+margin:8px;
+font-size:13px;
+}
+.hero{
+text-align:center;
+padding:85px 15px;
+background:linear-gradient(140deg,#242016,#101010);
+}
+.hero h1{font-size:35px;color:#e3c36c}
+.hero p{color:#ccc;line-height:2}
+.btn{
+display:inline-block;
+background:#d8b65b;
+color:#111;
+padding:13px 25px;
+border-radius:7px;
+text-decoration:none;
+font-weight:bold;
+}
+.products{padding:35px 20px;text-align:center}
+.products h2{color:#e3c36c}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:18px;
+max-width:900px;
+margin:30px auto;
+}
+.card{
+background:#202020;
+padding:25px;
+border:1px solid #393329;
+border-radius:12px;
+}
+.card h3{color:#e3c36c}
+.card p{color:#ccc}
+footer{
+text-align:center;
+padding:25px;
+background:#191919;
+color:#aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MATIN SHOP</div>
+<nav>
+<a href="#">خانه</a>
+<a href="#products">محصولات</a>
+<a href="#contact">تماس</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>به Matin Shop خوش آمدید</h1>
+<p>خریدی متفاوت، تجربه‌ای مدرن و خاص</p>
+<a class="btn" href="#products">مشاهده محصولات</a>
+</section>
+
+<section class="products" id="products">
+<h2>محصولات فروشگاه</h2>
+<div class="grid">
+<div class="card">
+<h3>محصول شماره ۱</h3>
+<p>توضیحات محصول را اینجا بنویسید.</p>
+</div>
+<div class="card">
+<h3>محصول شماره ۲</h3>
+<p>توضیحات محصول را اینجا بنویسید.</p>
+</div>
+<div class="card">
+<h3>محصول شماره ۳</h3>
+<p>توضیحات محصول را اینجا بنویسید.</p>
+</div>
+</div>
+</section>
+
+<footer id="contact">
+<p>MATIN SHOP</p>
+<p>تمام حقوق محفوظ است.</p>
+</footer>
+
+</body>
+</html>
